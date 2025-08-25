@@ -1,0 +1,38 @@
+# Copy this file to .env and fill in your actual API keys and tokens
+
+# Twilio Configuration (Primary - for Twilio integration)
+TWILIO_ACCOUNT_SID=your_twilio_account_sid_here
+TWILIO_AUTH_TOKEN=your_twilio_auth_token_here
+TWILIO_WHATSAPP_NUMBER=whatsapp:+14155238886
+
+# OpenAI Configuration
+OPENAI_API_KEY=your_openai_api_key_here
+OPENAI_MODEL=gpt-4
+
+# Application Configuration
+SIMULATION_MODE=True
+DEBUG=True
+LOG_LEVEL=INFO
+
+# Server Configuration
+HOST=0.0.0.0
+PORT=8000
+
+# Webhook Configuration (for ngrok or production)
+WEBHOOK_BASE_URL=https://your-ngrok-url.ngrok.io
+
+# Legacy Configuration (for original WhatsApp Business Platform implementation)
+WHATSAPP_ACCESS_TOKEN=your_whatsapp_access_token_here
+WHATSAPP_PHONE_NUMBER_ID=your_phone_number_id_here
+WHATSAPP_WEBHOOK_VERIFY_TOKEN=your_webhook_verify_token_here
+WHATSAPP_BUSINESS_ACCOUNT_ID=your_business_account_id_here
+
+# ElevenLabs Configuration (for original implementation)
+ELEVENLABS_API_KEY=your_elevenlabs_api_key_here
+ELEVENLABS_VOICE_ID=your_preferred_voice_id_here
+
+# Optional: Database Configuration
+# DATABASE_URL=sqlite:///./voice_bot.db
+
+# Optional: Redis Configuration (for caching)
+# REDIS_URL=redis://localhost:6379
